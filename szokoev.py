@@ -1,35 +1,12 @@
-ev=int(input("Kerek egy ev szamot:"))
+def is_szokoev(ev):
+    if (ev % 4 == 0 and ev % 100 != 0) or (ev % 400 == 0):
+        return True
+    else:
+        return False
 
-if(ev%4==0 and ev%100==0 and ev%400==0):
-    print("szokoev")
-elif(ev%4==0 and ev%100==0):
-    print("simaev")
-elif(ev%4==0):
-    print("szokoev")
-else:
-    print("simaev")
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+if __name__ == "__main__":
+    ev = int(input("Kerek egy ev szamot:"))
+    if is_szokoev(ev):
+        print("szokoev")
+    else:
+        print("simaev")
